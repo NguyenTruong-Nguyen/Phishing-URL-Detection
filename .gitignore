@@ -1,25 +1,24 @@
 ﻿# Python environments
-.venv/
-.venv-1/
-venv/
-venv-1/
+.venv*/
+venv*/
 
-# Dataset files
-Phishing-URL-Detection/data/raw/*.csv
-Phishing-URL-Detection/data/external/*.csv
-Phishing-URL-Detection/data/partitions/
-
-# Python cache
-__pycache__/
-*.py[cod]
-
-# Testing
-.pytest_cache/
-.pytest-tmp/
-
-# Environment variables
+# Local environment/secrets
 .env
 .env.*
+
+# Dataset and generated partitions
+/data/raw/*.csv
+/data/partitions/
+
+# Large generated model bundle
+/models/demo_bundle.joblib
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+.pytest-tmp/
 
 # Jupyter
 .ipynb_checkpoints/
