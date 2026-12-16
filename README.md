@@ -163,16 +163,6 @@ Các tỷ lệ dưới đây được tính trên Fit theo `reports/tables/eda_s
 
 Đây là các quan sát thống kê riêng của dataset hiện tại, không phải đặc điểm phổ quát của mọi URL Legitimate hoặc Phishing.
 
-## Final Test và giới hạn
-
-`RUN_FINAL_TEST = False` theo mặc định. Hiện chưa có kết quả Final Test được báo cáo; không tuyên bố model đã được đánh giá trên một Test set độc lập, chưa từng được xem. Validation metrics không phải bằng chứng về hiệu suất production.
-
-- **Phạm vi đặc trưng:** Chỉ dùng 24 đặc trưng lexical/structural từ chuỗi URL; không dùng nội dung website hoặc tín hiệu ngữ cảnh.
-- **Nguồn dữ liệu:** Dùng một nguồn dataset; SHA-256 local chưa được khớp độc lập với file gốc.
-- **Đánh giá:** Chưa báo cáo Final Test; các metric hiện có là Validation metrics.
-- **Triển khai:** Demo Streamlit phục vụ thử nghiệm, chưa được đánh giá trong môi trường production.
-- **Ứng dụng thực tế:** Kết quả dự đoán chỉ mang tính tham khảo, không nên là căn cứ bảo mật duy nhất.
-
 ## Future Work
 
 - Bổ sung nguồn dữ liệu Legitimate và Phishing để đánh giá tính đa dạng.
